@@ -1,45 +1,114 @@
-<h1 align="center">📝 MERN Stack Note Taking App ✨</h1>
 
-![Demo App](/frontend/public/screenshot-for-readme.png)
+# MERN ThinkBoard
 
-Highlights:
+A full-stack note-taking application built with the MERN stack (MongoDB, Express.js, React, Node.js). This app allows users to create, read, update, and delete notes seamlessly.
 
-- 🧱 Full-Stack App Built with the MERN Stack (MongoDB, Express, React, Node)
-- ✨ Create, Update, and Delete Notes with Title & Description
-- 🛠️ Build and Test a Fully Functional REST API
-- ⚙️ Rate Limiting with Upstash Redis — a Real-World Concept Explained Simply
-- 🚀 Completely Responsive UI
-- 🌐 Explore HTTP Methods, Status Codes & SQL vs NoSQL
-- 📦 Deployment Guide Included — Add the Live App to Your Resume
-- 📚 Designed for Absolute Beginners
+## Features
 
----
+- Create, edit, and delete notes
+- View all notes in a card-based layout
+- Responsive design with Tailwind CSS and DaisyUI
+- Real-time notifications with React Hot Toast
+- RESTful API backend
+- Rate limiting UI for better user experience
 
-## 🧪 .env Setup
+## Tech Stack
 
-### Backend (`/backend`)
+### Frontend
+- React 19
+- Vite
+- React Router for navigation
+- Axios for API calls
+- Tailwind CSS for styling
+- DaisyUI for UI components
+- Lucide React for icons
+- React Hot Toast for notifications
+
+### Backend
+- Node.js
+- Express.js
+- MongoDB with Mongoose
+- CORS for cross-origin requests
+- Environment variables with dotenv
+
+## Installation
+
+1. Clone the repository:
+   ```bash
+   git clone <repository-url>
+   cd mern-thinkboard
+   ```
+
+2. Install dependencies for both frontend and backend:
+   ```bash
+   npm run build
+   ```
+   This command installs dependencies for both backend and frontend, and builds the frontend.
+
+3. Set up environment variables:
+   Create a `.env` file in the `backend` directory with:
+   ```
+   MONGO_URI=your_mongodb_connection_string
+   PORT=5000
+   ```
+
+4. Start the application:
+   ```bash
+   npm start
+   ```
+   This starts the backend server. The frontend is built and served statically.
+
+For development:
+- Backend: `cd backend && npm run dev`
+- Frontend: `cd frontend && npm run dev`
+
+## Usage
+
+- Access the app at `http://localhost:5000` (or your configured port)
+- Create new notes using the "Create" page
+- View all notes on the home page
+- Click on a note card to view details
+- Edit or delete notes as needed
+
+## API Endpoints
+
+- `GET /api/notes` - Get all notes
+- `GET /api/notes/:id` - Get a specific note
+- `POST /api/notes` - Create a new note
+- `PUT /api/notes/:id` - Update a note
+- `DELETE /api/notes/:id` - Delete a note
+
+## Project Structure
 
 ```
-MONGO_URI=<your_mongo_uri>
-
-UPSTASH_REDIS_REST_URL=<your_redis_rest_url>
-UPSTASH_REDIS_REST_TOKEN=<your_redis_rest_token>
-
-NODE_ENV=development
+mern-thinkboard/
+├── backend/
+│   ├── src/
+│   │   ├── config/
+│   │   ├── controllers/
+│   │   ├── middleware/
+│   │   ├── models/
+│   │   └── routes/
+│   └── package.json
+├── frontend/
+│   ├── public/
+│   ├── src/
+│   │   ├── components/
+│   │   ├── lib/
+│   │   └── pages/
+│   └── package.json
+├── package.json
+└── README.md
 ```
 
-## 🔧 Run the Backend
+## Contributing
 
-```
-cd backend
-npm install
-npm run dev
-```
+1. Fork the repository
+2. Create a feature branch
+3. Make your changes
+4. Test thoroughly
+5. Submit a pull request
 
-## 💻 Run the Frontend
+## License
 
-```
-cd frontend
-npm install
-npm run dev
-```
+This project is licensed under the ISC License.
