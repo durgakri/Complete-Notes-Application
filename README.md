@@ -1,5 +1,5 @@
 
-# MERN ThinkBoard
+# Complete Notes Application
 
 A full-stack note-taking application built with the MERN stack (MongoDB, Express.js, React, Node.js). This app allows users to create, read, update, and delete notes seamlessly.
 
